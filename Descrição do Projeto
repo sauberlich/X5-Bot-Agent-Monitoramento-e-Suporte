@@ -1,0 +1,18 @@
+    ESCOPO GERAL
+ -- Instalar o WhatsBot Pro em um servidor local.
+ -- Integrar o WhatsBot com Zabbix, Dude e Telegram.
+ -- Integrar WhatsBot com Google Earth ou Maps para gerar traçados e indicar zona alvo.
+
+
+  FUNCIONALIDADES
+ -- Filtrar chamados graves de falhas de rede, ligar no grupo até alguém atender, quando alguém
+atender, finalizar a chamada e enviar uma mensagem nesse grupo para avisar em que tracho foi a falha.
+
+ -- Quando enviado a aferição do otdr no grupo, fazer a análize dos resultados, integrar com o google Earth ou Maps
+medir o traçado baseado no banco de dados das nossas redes.
+ 
+ -- Informar aos grupos de ativação do clientes que estamos com a falha desde a hora do inicio da ocorrencia.
+
+ -- Quando for finalizado a ocorrência avisar os grupos que o serviço foi restabelecido.
+
+ -- Elaborar o reporte técnico de falhas e salvar no google drive para envio.
